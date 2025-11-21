@@ -1,0 +1,6 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="180" height="180" rx="32" fill="black"></rect>
+  <text x="50%" y="58%" text-anchor="middle" font-size="110" fill="white" font-family="serif" font-weight="600">
+    S
+  </text>
+</svg>
